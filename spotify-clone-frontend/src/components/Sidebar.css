@@ -1,0 +1,73 @@
+.sidebar-container {
+  background-color: #000;
+  padding: 20px 10px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.spotify-logo {
+  width: 130px; /* Adjust as needed */
+  margin-bottom: 20px;
+  padding-left: 10px; /* Align with text */
+}
+
+.sidebar-nav ul,
+.playlist-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-nav li a,
+.sidebar-playlists a {
+  color: #b3b3b3;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  margin-bottom: 5px;
+  border-radius: 4px;
+  transition: color 0.2s ease-in-out;
+}
+
+.sidebar-nav li a:hover,
+.sidebar-playlists a:hover {
+  color: #fff;
+}
+
+.sidebar-nav li a.active {
+  color: #fff;
+  background-color: #282828;
+}
+
+.sidebar-nav li a i,
+.sidebar-playlists a i {
+  margin-right: 10px;
+  font-size: 20px;
+}
+
+.playlist-title {
+  color: #b3b3b3;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 10px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.create-playlist,
+.liked-songs {
+  font-weight: bold;
+}
+
+.sidebar-divider {
+  border: none;
+  border-top: 1px solid #282828;
+  margin: 10px 10px 20px 10px;
+}
+
+.playlist-list li a {
+  font-size: 14px;
+  padding: 5px 10px;
+}

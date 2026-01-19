@@ -1,0 +1,15 @@
+.greeting-section-container {
+  margin-bottom: 40px;
+}
+
+.greeting-title {
+  color: #fff;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.greeting-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Adjust card width as needed */
+  gap: 20px;
+}
